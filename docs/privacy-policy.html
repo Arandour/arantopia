@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Arantopia</title>
+    <style>
+        body { font-family: -apple-system, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+        h1 { color: #111; }
+        h2 { color: #333; margin-top: 2em; }
+        p, li { color: #444; }
+        code { font-size: 0.95em; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+    <p><strong>App:</strong> Arantopia<br>
+       <strong>Developer:</strong> Andreas Schulz<br>
+       <strong>Last updated:</strong> December 10, 2026</p>
+
+    <h2>Summary</h2>
+    <p>Arantopia does not collect, transmit, or share any personal data.
+       It does send a few anonymous statistics about how far players get in the game that cannot be
+       tied to you (see <em>Anonymous Usage Statistics</em> below).
+       Your world is stored on your device and, if you use iCloud, in your personal iCloud account
+       so it can sync between your devices. The developer has no access to it. Optional Game Center
+       achievements and the leaderboard are handled entirely by Apple. There are no in-app purchases
+       and no advertising.</p>
+
+    <h2>Data We Store</h2>
+    <ul>
+        <li><strong>Game progress</strong> (your world: the map, what you have gathered, crafted and built, your skills
+            and levels, the tasks of the valley) — stored locally in a file on your device and synced through iCloud
+            (see below).</li>
+        <li><strong>Settings</strong> (sound, music, vibration, control style, level-up hints, and which hints you have
+            already seen) — stored locally via UserDefaults. Never leaves your device.</li>
+    </ul>
+
+    <h2>iCloud Sync</h2>
+    <p>If your device is signed in to iCloud, Arantopia stores a copy of your world in your personal
+       iCloud account (Apple's iCloud key-value storage) so that it syncs between your own devices.
+       This data stays within your Apple ID; the developer cannot read or access it. Without iCloud
+       the game works identically — your world is then kept on the device only. Apple's handling of
+       iCloud data is described in
+       <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+
+    <h2>Game Center</h2>
+    <p>If you are signed in to Apple's Game Center, Arantopia reports the achievements you earn to
+       Game Center so they appear in your Game Center profile, and submits your total level (the sum
+       of your skill levels) to the game's leaderboard, where other Game Center players can see it
+       next to your Game Center nickname. This is optional: without a Game Center sign-in the game
+       works identically and nothing is reported. Game Center is operated by Apple; the app never
+       sees your Game Center friends or profile data beyond the sign-in status. Apple's handling of
+       Game Center data is described in
+       <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+
+    <h2>Anonymous Usage Statistics</h2>
+    <p>To find out where players get stuck and how quickly they progress — so the game can be
+       improved — Arantopia sends a small, anonymous signal at these moments, each only once:</p>
+    <ul>
+        <li><code>game_started</code> — when you begin a new world. It carries nothing else.</li>
+        <li><code>milestone_reached</code> — when you complete a step on the main path through the valley
+            (for example your first stone axe or the base of your hut). It carries only the fixed name of that step.</li>
+        <li><code>level_reached</code> — when one of your skills reaches level 10, 20 or 30.
+            It carries only the name of the skill and the level.</li>
+    </ul>
+    <p>These are the only signals the game sends. They never contain your world, your position,
+       what you have built, or any text.</p>
+    <p>Like any analytics tool, the service we use
+       (<a href="https://telemetrydeck.com/privacy/">TelemetryDeck</a>, a European provider)
+       attaches standard technical context to each signal: the app version, the device model and
+       iOS version, screen size, your language and region settings, display and accessibility
+       preferences, the time the signal was sent, and an identifier for the current app session
+       that is discarded when the session ends. Values that could tell installations apart — such as
+       the date of first use, how often or how long the app has been used, your time zone and the
+       local hour — are replaced by the same fixed value on every installation.</p>
+    <p><strong>None of this identifies you.</strong> The app reports the same fixed value for
+       every installation instead of a user or device identifier, so signals carry no identifier
+       that links them to you, to your device, or to each other across sessions. No advertising
+       identifier is used, nothing is shared with advertisers or data brokers, and the data is
+       never sold.</p>
+
+    <h2>Data We Do Not Collect</h2>
+    <ul>
+        <li>No account or sign-in required</li>
+        <li>No tracking — no advertising identifiers, no device ID, no cross-app or cross-site tracking of any kind</li>
+        <li>No user or device identifier in the anonymous usage statistics described above, and nothing of your world</li>
+        <li>No in-app purchases and no advertising</li>
+        <li>No location data</li>
+        <li>No contacts, camera, or microphone access</li>
+        <li>No crash reporting — the app has no crash-reporting service integrated</li>
+        <li>No data is shared with third parties for advertising or marketing</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Arantopia does not knowingly collect data from children under 13.
+       The app contains no age-gated content or features requiring parental consent.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? Contact: <a href="mailto:schulzan@googlemail.com">schulzan@googlemail.com</a></p>
+</body>
+</html>
